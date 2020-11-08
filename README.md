@@ -8,6 +8,14 @@ Eclipse workspace backup
 
 ![alt text](https://img.shields.io/badge/Language-English-informational?style=for-the-badge)
 
+## Contents
+
+Eclipse workspaces from the university courses:
+
+- `I3A`: Information Technology III A (C++ and Java)
+- `I3B`: Information Technology III B (Java)
+- `TVSW`: Software Testing and Check (exercises, KeY, model verification)
+
 ## Authors
 
 ### Team
