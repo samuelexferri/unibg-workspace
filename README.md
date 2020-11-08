@@ -6,7 +6,7 @@
 
 Eclipse workspace backup
 
-![alt text](https://img.shields.io/badge/Language-English-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-English-informational?style=for-the-badge)
 
 ## Authors
 
